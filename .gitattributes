@@ -1,0 +1,11 @@
+.gitattributes text eol=lf
+README.md text eol=lf
+SHA256SUMS.txt text eol=lf
+VALIDATION.md text eol=lf
+docs/CHANGELOG.md text eol=lf
+docs/DEVELOPMENT.md text eol=lf
+docs/LOGIC.md text eol=lf
+src/v3_23/*.bas text eol=lf
+src/v3_23/*.cls text eol=lf
+src/v3_23/*.frm text eol=lf
+src/v3_23/*.txt text eol=lf
