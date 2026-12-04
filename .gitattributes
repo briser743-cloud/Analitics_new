@@ -31,3 +31,7 @@ src/v3_31/*.bas text eol=lf
 src/v3_31/*.cls text eol=lf
 src/v3_31/*.frm text eol=lf
 src/v3_31/*.txt text eol=lf
+src/v3_34/*.bas text eol=lf
+src/v3_34/*.cls text eol=lf
+src/v3_34/*.frm text eol=lf
+src/v3_34/*.txt text eol=lf
